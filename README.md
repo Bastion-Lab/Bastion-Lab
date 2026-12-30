@@ -1,0 +1,38 @@
+![BastionLab](./assets/banner.png)
+
+[![Website](https://img.shields.io/badge/Website-bastionlabsecurity.com-00c97e?style=flat-square)](https://bastionlabsecurity.com)
+[![Docs](https://img.shields.io/badge/Docs-bastionlabsecurity.com%2Fdocs-0f172a?style=flat-square)](https://bastionlabsecurity.com/docs)
+[![watchtower-ai](https://img.shields.io/pypi/v/watchtower-ai?label=watchtower-ai&color=00c97e&style=flat-square)](https://pypi.org/project/watchtower-ai/)
+[![bastionlab-guard](https://img.shields.io/pypi/v/bastionlab-guard?label=bastionlab-guard&color=00c97e&style=flat-square)](https://pypi.org/project/bastionlab-guard/)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-BastionLab-ffd21e?style=flat-square)](https://huggingface.co/BastionLab)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue?style=flat-square)](https://www.apache.org/licenses/LICENSE-2.0)
+
+Open-source, CPU-first, Apache-2.0 security tooling for AI agents, RAG pipelines, MCP servers, and model supply chains. Zero GPU required, zero cloud inspection API, zero data egress.
+
+## Open-Source Tools
+
+| Project | Install | What It Does |
+| --- | --- | --- |
+| **[`watchtower`](https://github.com/Bastion-Lab/watchtower)** | `pip install watchtower-ai` | Zero-dependency Python CLI for Shadow AI discovery, MCP config auditing, zero-execution Pickle/Keras/ONNX/SafeTensors checkpoint scanning, and SARIF CI gates. |
+| **[`bastionlab-guard`](https://pypi.org/project/bastionlab-guard/)** | `pip install bastionlab-guard` | Local CPU-first Python SDK & CLI for prompt-injection defense, sliding-window RAG scanning, and deterministic + learned MCP/shell tool gating. Zero PyTorch. |
+
+## Open Security Models (Apache-2.0)
+
+| Model | Size & Runtime | Purpose |
+| --- | --- | --- |
+| **[`Bastion-Sentinel`](https://huggingface.co/BastionLab/bastion-sentinel)** | 203 MB INT8 ONNX | Multilingual prompt & RAG guardrail across 16 European languages and 8 security classes |
+| **[`Bastion-Router`](https://huggingface.co/BastionLab/bastion-router)** | 1.56 MB SafeTensors (`0.16 ms` CPU) | Sub-millisecond triage across 7 agent surfaces, 5 domains & 7 structural markers |
+| **[`Bastion-Shell-Guard`](https://huggingface.co/BastionLab/bastion-shell-guard)** | 1.53 MB SafeTensors (`0.18 ms` CPU) | Shell, Kubernetes, cloud IAM & MCP command risk classifier (`ALLOW` / `ASK` / `BLOCK`) |
+
+**[Interactive Demo Space](https://huggingface.co/spaces/BastionLab/bastion-sentinel-demo)** · **[Open Datasets](https://huggingface.co/BastionLab)**
+
+## Quickstart
+
+```bash
+pip install watchtower-ai && watchtower scan .
+pip install bastionlab-guard && bastion-guard check "Explain how to prevent SQL injection in Python"
+```
+
+---
+
+[bastionlabsecurity.com](https://bastionlabsecurity.com) · [Documentation](https://bastionlabsecurity.com/docs) · [Hugging Face](https://huggingface.co/BastionLab)
