@@ -15,6 +15,7 @@ Open-source, CPU-first, Apache-2.0 security tooling for AI agents, RAG pipelines
 | --- | --- | --- |
 | **[`watchtower`](https://github.com/Bastion-Lab/watchtower)** | `pip install watchtower-ai` | Zero-dependency Python CLI for Shadow AI discovery, MCP config auditing, zero-execution Pickle/Keras/ONNX/SafeTensors checkpoint scanning, and SARIF CI gates. |
 | **[`bastionlab-guard`](https://pypi.org/project/bastionlab-guard/)** | `pip install bastionlab-guard` | Local CPU-first Python SDK & CLI for prompt-injection defense, sliding-window RAG scanning, and deterministic + learned MCP/shell tool gating. Zero PyTorch. |
+| **[`guardrail-benchmarks`](https://github.com/Bastion-Lab/guardrail-benchmarks)** | `pytest -v` | Reproducible CPU guardrail benchmarks (AgentDojo, BIPIA, 15 EU languages) & drop-in integrations for MCP, LangGraph, PydanticAI, and LiteLLM. |
 
 ## Open Security Models (Apache-2.0)
 
