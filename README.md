@@ -21,7 +21,7 @@ Open-source, CPU-first, Apache-2.0 security tooling for AI agents, RAG pipelines
 
 | Model | Size & Runtime | Purpose |
 | --- | --- | --- |
-| **[`Bastion-Sentinel`](https://huggingface.co/BastionLab/bastion-sentinel)** | 203 MB INT8 ONNX | Multilingual prompt & RAG guardrail across 16 European languages and 8 security classes |
+| **[`Bastion-Sentinel`](https://huggingface.co/BastionLab/bastion-sentinel)** | 141 MB INT8 ONNX | Multilingual prompt & RAG guardrail across 16 European languages and 8 security classes |
 | **[`Bastion-Router`](https://huggingface.co/BastionLab/bastion-router)** | 1.56 MB SafeTensors (`0.16 ms` CPU) | Sub-millisecond triage across 7 agent surfaces, 5 domains & 7 structural markers |
 | **[`Bastion-Shell-Guard`](https://huggingface.co/BastionLab/bastion-shell-guard)** | 1.53 MB SafeTensors (`0.18 ms` CPU) | Shell, Kubernetes, cloud IAM & MCP command risk classifier (`ALLOW` / `ASK` / `BLOCK`) |
 
